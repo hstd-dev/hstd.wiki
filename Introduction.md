@@ -1,5 +1,3 @@
-# Introduction
-
 **HyperStandard (hstd)** is a minimal JavaScript library designed for building **fast**, **interactive**, and **extensible** web interfaces.
 
 It provides a concise and reactive programming model with a small API surface:
